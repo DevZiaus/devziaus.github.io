@@ -2,7 +2,7 @@
 
 Personal portfolio website for **Md Ziaus Samad (DevZiaus)** — Full-stack engineer and Google Certified Associate Cloud Engineer.
 
-Live site: [devziaus.tech](https://devziaus.tech)
+Live site: [devziaus.tech](https://devziaus.tech) · Backup mirror: [devziaus.github.io](https://devziaus.github.io)
 
 ## Tech Stack
 
@@ -26,6 +26,9 @@ Live site: [devziaus.tech](https://devziaus.tech)
 ## Project Structure
 
 ```text
+├── .github/
+│   └── workflows/
+│       └── deploy.yml          # GitHub Actions workflow for GitHub Pages backup
 ├── netlify/
 │   └── edge-functions/
 │       └── verify-contact.ts   # Server-side contact form & Turnstile verification
@@ -62,8 +65,8 @@ Live site: [devziaus.tech](https://devziaus.tech)
 ### Installation
 
 ```bash
-git clone https://github.com/DevZiaus/devziaus-nextjs-static-portfolio.git
-cd devziaus-nextjs-static-portfolio
+git clone https://github.com/DevZiaus/devziaus.github.io.git
+cd devziaus.github.io
 npm install
 ```
 
@@ -93,7 +96,9 @@ TURNSTILE_SECRET_KEY=your_turnstile_secret_key
 - **Content & Links:** Edit [`src/data/site.ts`](src/data/site.ts) to update bio details, services, projects, testimonials, credentials, stack tags, or blog posts.
 - **Design Tokens:** See [`DESIGN.md`](DESIGN.md) and [`src/app/globals.css`](src/app/globals.css) for light/dark color tokens, typography, and spacing rules.
 
-## Deployment (Netlify)
+## Deployment
+
+### Netlify (Primary — devziaus.tech)
 
 This repository is preconfigured for Netlify via [`netlify.toml`](netlify.toml):
 
@@ -101,6 +106,12 @@ This repository is preconfigured for Netlify via [`netlify.toml`](netlify.toml):
 2. Netlify automatically runs `npm run build` and publishes `out/`.
 3. Enable **Forms detection** in Netlify site settings so `public/__forms.html` is registered.
 4. Add `NEXT_PUBLIC_TURNSTILE_SITE_KEY` and `TURNSTILE_SECRET_KEY` under **Site configuration → Environment variables**.
+
+### GitHub Pages (Backup — devziaus.github.io)
+
+1. In repository **Settings → Pages**, set **Source** to **GitHub Actions**.
+2. Pushing to `main` (or running the workflow manually) executes [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) to build `out/` and deploy to `https://devziaus.github.io`.
+3. The contact form backend (Netlify Forms + Edge Function) is active only on the primary Netlify deployment.
 
 ## Contact
 

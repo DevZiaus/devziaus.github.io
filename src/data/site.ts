@@ -50,7 +50,7 @@ export const projects = [
         desc: 'Full-stack e-commerce store built with Next.js 16, Node/Express and PostgreSQL.',
         tags: ['Next.js 16', 'Express', 'PostgreSQL'],
         github: 'https://github.com/DevZiaus/Crochet-PeakZ',
-        live: '',
+        live: 'https://crochetpeakz.tech',
         image: '/crochet-peakz.png',
     },
     {
@@ -82,7 +82,7 @@ export const projects = [
         desc: 'Website for the Ansar Ali Foundation.',
         tags: [],
         github: 'https://github.com/DevZiaus/ansar-ali-foundation',
-        live: '',
+        live: 'https://ansar-ali-foundation.vercel.app',
         image: '/ansar-ali.png',
     },
     {
@@ -90,7 +90,7 @@ export const projects = [
         desc: 'Static personal blog built with Next.js and TypeScript.',
         tags: ['Next.js', 'TypeScript'],
         github: 'https://github.com/DevZiaus/devziaus-blog-nextjs',
-        live: '',
+        live: 'https://devziausblog.vercel.app',
         image: '/personal-blog.png',
     },
 ];

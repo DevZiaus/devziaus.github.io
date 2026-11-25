@@ -120,12 +120,12 @@ export default function Home() {
                         />
                         <div className='relative rounded-4xl border border-line/80 bg-surface p-2.5 shadow-2xl'>
                             <Image
-                                src='/profile.jpg'
+                                src='/profile.png'
                                 alt={`Portrait of ${site.name}`}
                                 width={640}
                                 height={640}
                                 priority
-                                className='aspect-square w-full rounded-[1.5rem] object-cover'
+                                className='aspect-square w-full rounded-3xl object-cover'
                             />
                             <div className='pointer-events-none absolute inset-x-5 bottom-5 flex items-center gap-2.5 rounded-2xl border border-line/80 bg-surface/90 px-3.5 py-2.5 shadow-lg backdrop-blur-md'>
                                 <span className='grid h-8 w-8 shrink-0 place-items-center rounded-xl bg-brand/15 text-link'>

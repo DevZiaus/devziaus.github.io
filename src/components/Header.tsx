@@ -41,7 +41,7 @@ export default function Header() {
       <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-6 focus:top-2 focus:z-50 focus:rounded-xl focus:bg-brand focus:px-3.5 focus:py-2 focus:font-semibold focus:text-navy">Skip to content</a>
       <div className="flex h-16 items-center justify-between rounded-2xl border border-line/80 bg-surface/80 px-3.5 shadow-[0_8px_30px_rgba(5,35,62,0.06)] backdrop-blur-xl sm:px-4 dark:shadow-[0_10px_30px_rgba(0,0,0,0.35)]">
         <Link href="/" className="flex items-center gap-3 rounded-xl py-1 pr-2 font-display text-lg font-bold tracking-tight transition-colors hover:text-hover" onClick={handleLogoClick}>
-          <span className="grid h-9 w-9 place-items-center rounded-xl border border-line/70 bg-white shadow-xs"><Image src="/logo.png" alt="" width={24} height={24} /></span>
+          <span className="grid h-9 w-9 place-items-center rounded-xl border border-line/70 bg-white shadow-xs"><Image src="/logo.png" alt="" width={224} height={234} className="h-6 w-auto" /></span>
           {site.brand}
         </Link>
         <nav aria-label="Main" className="hidden items-center gap-1 lg:flex">

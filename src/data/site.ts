@@ -42,7 +42,7 @@ export const projects = [
         desc: 'Mobile-first SaaS for small businesses that sell on Facebook, WhatsApp and Instagram. Sellers create, confirm, ship and track orders and manage inventory, customers and profit.',
         tags: ['Monorepo', 'Docker', 'GitHub Actions'],
         github: 'https://github.com/ZynoCodersLab/f-commerce',
-        live: '',
+        live: 'https://fcommerce.tech',
         image: '/f-commerce.png',
     },
     {

@@ -287,7 +287,7 @@ export default function Home() {
                                                 rel='noopener noreferrer'
                                                 className='btn btn-primary'
                                             >
-                                                Live demo
+                                                Live Site
                                                 <ArrowUpRight
                                                     size={16}
                                                     aria-hidden='true'
